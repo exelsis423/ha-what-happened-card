@@ -246,7 +246,7 @@ const de: Strings = {
   "just now": "gerade eben",
   "{count} changes in the last {minutes} min": "{count} Änderungen in den letzten {minutes} Min.",
 };
-const dictionaries: Record<string, Strings> = { en, de };
+const dictionaries: Record<string, Strings> = { en, de, fr };
 
 /** Register (or extend) a language's dictionary. Missing keys fall back to English. */
 export function registerStrings(lang: string, dict: Strings): void {
